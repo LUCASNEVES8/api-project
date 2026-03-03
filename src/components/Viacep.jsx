@@ -54,7 +54,10 @@ export default function ViaCep() {
 
       {dados && (
         <div>
+          <p><strong>CEP:</strong> {dados.cep}</p>
+          <p><strong>Logradouro:</strong> {dados.logradouro}</p>
           <p><strong>Bairro:</strong> {dados.bairro}</p>
+          <p><strong>Cidade:</strong> {dados.localidade}</p>
           <p><strong>Estado:</strong> {dados.uf}</p>
         </div>
       )}
